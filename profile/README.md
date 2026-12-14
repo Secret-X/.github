@@ -1,53 +1,52 @@
 
 <div align="center">
 
-  <img src="../assets/logos/secretx-logo.png" alt="SecretX" width="180">
+  <img src="../assets/logos/secretx-logo.png" alt="SecretX" width="240">
 
-  # SecretX
+  ### Technology. Simplified.
 
-  **Technology. Simplified.**
-
-  Building fast, reliable and privacy-first software.
+  Simple software. Better digital experiences.
 
 </div>
 
 ---
 
-## About
+## About us
 
-SecretX is an independent technology initiative focused on building
-simple, useful and accessible software.
+SecretX is an independent technology initiative focused on
+building simple, reliable and privacy-first software.
 
-We believe technology should respect your privacy, work reliably
-and make everyday digital experiences better.
+We believe useful technology should be accessible to everyone,
+without unnecessary complexity, intrusive ads or compromises
+on privacy.
 
-## What We Build
+## What we build
 
-- Privacy and security utilities
+- Privacy and security tools
 - Browser extensions
-- Developer tools
+- Developer utilities
 - Automation tools and scripts
-- Open-source software
+- Open-source projects
 
-## Our Principles
+## What we value
 
-- **Privacy first** — Respect user data.
-- **Simplicity** — Keep things intuitive and lightweight.
-- **Reliability** — Build software people can depend on.
-- **Accessibility** — Make useful technology available to everyone.
-- **Community** — Learn, build and improve together.
+- Privacy by default
+- Simplicity over complexity
+- Quality over quantity
+- Open collaboration
+- Continuous improvement
 
-## Contributing
+## Get involved
 
-We welcome ideas, feedback, bug reports and contributions.
-Explore our repositories and help us build better software.
+Good ideas can come from anywhere. Whether you're a developer,
+designer or someone who simply enjoys technology, you're
+welcome here.
+
+Explore our projects, share feedback, report issues or
+contribute to something you find useful.
 
 ---
 
 <div align="center">
-
-  Built with purpose. Designed for everyone.
-
-  **SecretX**
-
+  <sub>Built with care. Made for everyone.</sub>
 </div>
