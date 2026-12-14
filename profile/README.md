@@ -1,99 +1,53 @@
-# 🛡️ Secret-X
 
-> **Building fast, privacy-first, open-source software for everyone.**
+<div align="center">
 
-Welcome to **Secret-X** 👋
+  <img src="../assets/logos/secretx-logo.png" alt="SecretX" width="180">
 
-We create lightweight, secure, and open-source software that solves real-world problems. From automation bots and developer tools to privacy-focused utilities, our mission is to build software that is simple, transparent, and accessible to everyone.
+  # SecretX
 
-<p align="center">
-  <a href="https://github.com/Secret-X">
-    <img src="https://img.shields.io/github/followers/Secret-X?style=for-the-badge&logo=github&label=Followers" alt="Followers">
-  </a>
-  <a href="mailto:secretx.main@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail" alt="Email">
-  </a>
-  <a href="https://github.com/Secret-X?tab=repositories">
-    <img src="https://img.shields.io/badge/Open%20Source-Projects-success?style=for-the-badge" alt="Projects">
-  </a>
-</p>
+  **Technology. Simplified.**
+
+  Building fast, reliable and privacy-first software.
+
+</div>
 
 ---
 
-## 🚀 Mission
+## About
 
-At Secret-X, we believe software should be:
+SecretX is an independent technology initiative focused on building
+simple, useful and accessible software.
 
-- 🔐 Privacy-first
-- ⚡ Fast and lightweight
-- 🛠️ Open source
-- 🤝 Community-driven
-- 📚 Well documented
+We believe technology should respect your privacy, work reliably
+and make everyday digital experiences better.
 
----
+## What We Build
 
-## 📦 Projects
+- Privacy and security utilities
+- Browser extensions
+- Developer tools
+- Automation tools and scripts
+- Open-source software
 
-Our organization develops:
+## Our Principles
 
-- 🤖 Discord & Telegram Bots
-- 🔒 Security & Privacy Tools
-- 💻 Developer Libraries
-- 🌐 Web Applications
-- ⚙️ Automation Scripts
-- 📱 Productivity Utilities
+- **Privacy first** — Respect user data.
+- **Simplicity** — Keep things intuitive and lightweight.
+- **Reliability** — Build software people can depend on.
+- **Accessibility** — Make useful technology available to everyone.
+- **Community** — Learn, build and improve together.
 
----
+## Contributing
 
-## 🌟 Why Secret-X?
-
-- Minimal dependencies
-- Clean and maintainable code
-- MIT licensed projects
-- Beginner-friendly contributions
-- Modern development practices
+We welcome ideas, feedback, bug reports and contributions.
+Explore our repositories and help us build better software.
 
 ---
 
-## 🤝 Contributing
+<div align="center">
 
-We welcome contributors of all experience levels.
+  Built with purpose. Designed for everyone.
 
-1. Fork the repository
-2. Create your feature branch
-3. Commit your changes
-4. Push to GitHub
-5. Open a Pull Request
+  **SecretX**
 
-Every contribution helps improve the open-source ecosystem.
-
----
-
-## 📬 Contact
-
-- 📧 Email: **secretx.main@gmail.com**
-- 🐙 GitHub: **https://github.com/Secret-X**
-
----
-
-## ⭐ Support
-
-If you enjoy our projects:
-
-- ⭐ Star your favorite repositories
-- 👥 Follow the organization
-- 🐛 Report bugs and suggest features
-- 💙 Share Secret-X with others
-
----
-
-## 📜 License
-
-Unless stated otherwise, all projects are released under the **MIT License**.
-
----
-
-<p align="center">
-  <b>🛡️ Secret-X</b><br>
-  Building fast, privacy-first, open-source software for developers worldwide.
-</p>
+</div>
